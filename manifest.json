@@ -1,9 +1,9 @@
 {
-  "version": "0.2.8",
+  "version": "0.2.9",
   "minimumLauncherVersion": "0.0.0",
   "mandatory": true,
   "notes": [
-    "Corrected accounts bug\n\nJoin our Discord: https://discord.gg/Eyx5p22tc\n\nThought of the patch:\nThe best defense is attack."
+    "Corrected accounts bug\n\nJoin our Discord: https://discord.gg/Eyx5p22tc\n\nThought of the patch:\nLook forward."
   ],
   "package": {
     "url": "https://github.com/faelrisdev/doomsoul-updates/releases/download/Alpha-0.2.8/Doomsoul.zip",
