@@ -1,9 +1,9 @@
 {
-  "version": "0.2.9",
+  "version": "1.0.0",
   "minimumLauncherVersion": "0.0.0",
   "mandatory": true,
   "notes": [
-    "Corrected accounts bug\n\nJoin our Discord: https://discord.gg/Eyx5p22tc\n\nThought of the patch:\nLook forward."
+    "Added real-time multiplayer\n\nAdded Ranked Head to Head\n\nAdded custom games and lobbies\n\nAdded social features\n\nJoin our Discord: https://discord.gg/Eyx5p22tc\n\nThought of the patch:\nSky is the limit!"
   ],
   "package": {
     "url": "https://github.com/faelrisdev/doomsoul-updates/releases/download/Alpha-0.2.9/Doomsoul.zip",
