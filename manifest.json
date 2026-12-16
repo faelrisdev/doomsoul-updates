@@ -1,9 +1,15 @@
 {
-  "version": "1.0.11",
+  "version": "1.1.0",
   "minimumLauncherVersion": "0.0.0",
   "mandatory": true,
   "notes": [
-    "Added real-time multiplayer\n\nAdded Ranked Head to Head\n\nAdded custom games and lobbies\n\nAdded social features\n\nJoin our Discord: https://discord.gg/Eyx5p22tc\n\nThought of the patch:\nSky is the limit!"
+    "Added 5 new arenas with arena-specific monsters",
+    "Added battle pass and new types of cosmetics",
+    "Perfected custom games",
+    "Added spells and ultimates",
+    "Visual rework of the game",
+    "Join our Discord: https://discord.gg/Eyx5p22tc",
+    "Thought of the patch:\nThere can't be light without darkness"
   ],
   "package": {
     "url": "https://github.com/faelrisdev/doomsoul-updates/releases/download/Alpha-0.2.9/Doomsoul.zip",
