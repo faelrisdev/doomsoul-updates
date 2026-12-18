@@ -1,13 +1,11 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "minimumLauncherVersion": "0.0.0",
   "mandatory": true,
   "notes": [
-    "Replays now use graphics of the arena where the game happened",
-    "Name of used speels in the game are now shown the moment the spell is casted",
-    "Improved clarity of items won on the battle pass",
+    "Corrected cosmetic selection bug",
     "Join our Discord: https://discord.gg/Eyx5p22tc",
-    "Thought of the patch:\nNever give up on your dreams!."
+    "Thought of the patch:\nI was an adventurer like you till i got an arrow to the knee."
   ],
   "package": {
     "url": "https://github.com/faelrisdev/doomsoul-updates/releases/download/Alpha-0.2.9/Doomsoul.zip",
