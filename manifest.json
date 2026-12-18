@@ -1,22 +1,13 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "minimumLauncherVersion": "0.0.0",
   "mandatory": true,
   "notes": [
-    "Added customizable keyboard controls",
-    "Updated default spell and ultimate keybinds to F and G, or Q and E when using arrow keys",
-    "Added customizable maximum lives in custom games",
-    "Added notifications for friend requests and private messages",
-    "Renamed all profile icons and clearly identified the default icon",
-    "Added departure animations for arena-specific monsters",
-    "Reworked laser and explosion visual effects",
-    "Improved visual clarity and consistency across abilities",
-    "Improved character animations and effect tracking",
-    "Fixed inconsistent orb skin animations",
-    "Orb skins are now displayed independently for each player",
-    "Fixed several multiplayer issues and improved stability",
+    "Replays now use graphics of the arena where the game happened",
+    "Name of used speels in the game are now shown the moment the spell is casted",
+    "Improved clarity of items won on the battle pass",
     "Join our Discord: https://discord.gg/Eyx5p22tc",
-    "Thought of the patch:\nEven the smallest spark can ignite the darkest night."
+    "Thought of the patch:\nNever give up on your dreams!."
   ],
   "package": {
     "url": "https://github.com/faelrisdev/doomsoul-updates/releases/download/Alpha-0.2.9/Doomsoul.zip",
